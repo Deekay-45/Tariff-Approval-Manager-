@@ -1,0 +1,1 @@
+// Contracts data table
